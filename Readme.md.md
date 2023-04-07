@@ -1,3 +1,62 @@
+**TABLE OF CONTENTS**
+* [USER EXPERIENCE](#user-experience)
+    * [Strategy Plane](#strategy-plane)
+        * [Project Goals](#project-goals)
+            * [Problems We Are Trying to Solve](#problems-we-are-trying-to-solve)
+            * [Platform Goals](#platform-goals)
+    * [Scope Plane](#scope-plane)
+        * [Feature Planning](#feature-planning)
+    * [Structure Plane](#structure-plane)
+        * [Interaction Design](#interaction-design)
+            * [User Flow Diagram](#user-flow-diagram)
+        * [Information Architecture](#information-architecture)
+            * [Site Map](#site-map)
+        * [Database Design](#database-design)
+            * [Database ERD](#database-erd)
+            * [Data Modelling](#data-modelling)
+                * [User Model](#user-model)
+                * [UserProfile](#userprofile-model)
+                * [Category Model](#category-model)
+                * [Subcategory Model](#subcategory-model)
+                * [Mentor Model](#product-model)
+                * [Bookmark Model](#order-model)
+        * [User Stories](#user-stories)
+    * [Skeleton Plane](#skeleton-plane)
+        * [Wireframes](#wireframes)
+    * [Surface Plane](#surface-plane)
+        * [Typography](#typography)
+        * [Colour Palette](#colour-palette)
+        * [Imagery](#imagery)
+* [Agile Methodology](#agile-methodology)
+    * [GitHub Projects](#github-projects)
+* [Features](#features)
+    * [Mentor Expertise Categorization](#mentor-expertise-categorization)
+    * [Defensive Programming](#defensive-programming)
+    * [Accessibility](#accessibility)
+    * [Extra Meta Tags for Specific Pages](#extra-meta-tags-for-specific-pages)
+    * [Mentor Management - Authorized Personnel Only](#product-management---authorized-personnel-only)
+    * [Site Features Common to All Pages](#site-features-common-to-all-pages)
+    * [Site Pages](#site-pages)
+* [Future Development, Iteration and Implementation](#future-development-iteration-and-implementation)
+* [Technologies Used](#technologies-used)
+    * [Languages Used](#languages-used)
+    * [Frameworks Used](#frameworks-used)
+    * [Databases Used](#databases-used)
+    * [Libraries and Packages Used](#libraries-and-packages-used)
+    * [Programmes and Applications Used](#programmes-and-applications-used)
+    * [Cloud Application Platforms Used](#cloud-platforms-used)
+    * [Cloud Storage Services Used](#cloud-storage-services-used)
+* [Testing](#testing)
+* [Bugs, Issues and Solutions](#bugs-issues-and-solutions)
+* [Deployment and Local Development](#deployment-and-local-development)
+    * [Deployment](#deployment)
+    * [Local Development](#local-development)
+        * [How to Fork](#how-to-fork)
+        * [How to Clone](#how-to-clone)
+* [Credits](#credits)
+* [Acknowledgements](#acknowledgements)
+---
+
 :desktop_computer: [Live Website] () 
 :open_file_folder: [Github Repository] ()
 
@@ -63,7 +122,7 @@ Admin Page
 - As an admin I want to be able to approve or not approve posts.
 - As an admin I want to be able to approve or not approve comments. 
 
-# Features 
+# **Features** 
 ## Navigation
 ## Header
 ## Footer
