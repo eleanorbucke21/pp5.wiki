@@ -173,7 +173,13 @@ Admin Page
 - [Favicon](https://favicon.io/) - to insert icons in the website to make site more visually appealing.
 - [bootstrap-clean-blog](https://github.com/StartBootstrap/startbootstrap-clean-blog) - A bootstrap blog template imported in for CSS.
 
+###programmes-and-applications-used
+
+- [Adobe Express](https://www.adobe.com/express/) - a cloud-based design platform that enables users to create and share professional-quality designs.
+- [Adobe Photoshop]()- is a raster graphics editor developed and published by Adobe Inc. The software has become the most used tool for professional digital art, especially in raster graphics editing.
+
 ## <strong>Testing</strong>
+- [Jsonlint Validator](https://jsonlint.com/) was used to validate the Json code. 
 - [W3C Markup Validation Serice](https://validator.w3.org/) was used to test for error codes in the HTML.
 - [W3C CSS Validator](https://jigsaw.w3.org/css-validator/)  was used to test for error codes in the CSS.
 - [CI Python Linter](https://pep8ci.herokuapp.com/) was used to detect errors and potential problems in Python code.
