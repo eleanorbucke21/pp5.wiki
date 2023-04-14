@@ -1,7 +1,8 @@
 ## TABLE OF CONTENTS
 
 * [Automated Testing and Validation](#automated-testing-and-validation)
-    * [HTML Validation](###html-validation)
+* [Json Validation](https://jsonlint.com/)   
+* [HTML Validation](###html-validation)
     * [CSS Validation](#css-validation)
     * [JavaScript Validation](#javascript-validation)
     * [Python Validation](#python-validation)
