@@ -57,8 +57,8 @@
 * [Acknowledgements](#acknowledgements)
 ---
 
-:desktop_computer: [Live Website] () 
-:open_file_folder: [Github Repository] ()
+:desktop_computer: [Live Website] (https://pp5-dayscoming.herokuapp.com/) 
+:open_file_folder: [Github Repository] (https://github.com/eleanorbucke21/pp5)
 
 # User Experience
 
