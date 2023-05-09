@@ -57,8 +57,8 @@
 * [Acknowledgements](#acknowledgements)
 ---
 
-:desktop_computer: [Live Website] (https://pp5-dayscoming.herokuapp.com/) 
-:open_file_folder: [Github Repository] (https://github.com/eleanorbucke21/pp5)
+:desktop_computer: [Live Website](https://pp5-dayscoming.herokuapp.com/) 
+:open_file_folder: [Github Repository](https://github.com/eleanorbucke21/pp5)
 
 # User Experience
 
@@ -135,8 +135,8 @@ Admin Page
 
 ## <u>Font</u>
 The fonts used in this project were:
-- Roberto(https://fonts.google.com/specimen/Roboto). This was used in the body of the project.
-- Oswald(https://fonts.google.com/specimen/Oswald) This was used on headers through out the project. 
+- [Roberto](https://fonts.google.com/specimen/Roboto). This was used in the body of the project.
+- [Oswald](https://fonts.google.com/specimen/Oswald) This was used on headers through out the project. 
 
 ## <u>Color Scheme</u>
 
