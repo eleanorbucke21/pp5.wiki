@@ -134,8 +134,19 @@ Admin Page
 # Typography and Color Scheme
 
 ## <u>Font</u>
+The fonts used in this project were:
+- Roberto(https://fonts.google.com/specimen/Roboto). This was used in the body of the project.
+- Oswald(https://fonts.google.com/specimen/Oswald) This was used on headers through out the project. 
 
 ## <u>Color Scheme</u>
+
+The colout scheme used was:
+- dark gray #535453
+- light gray #D3D3D3
+- red #F80A0A
+
+These colors were chosen to emphasis the theme of the apocalyptic prepper website.   
+
 
 ## <strong>Wireframes</strong>
 ### Home Page
@@ -310,3 +321,4 @@ This website was deployed on Heroku.
 ### <u>Media</u>
 
 <strong><u>Images Used:</u></strong>
+
