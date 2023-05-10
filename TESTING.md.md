@@ -1,24 +1,25 @@
 ## TABLE OF CONTENTS
 
-* [Automated Testing and Validation](#automated-testing-and-validation)
-* [Json Validation](https://jsonlint.com/)   
-* [HTML Validation](###html-validation)
-    * [CSS Validation](#css-validation)
-    * [JavaScript Validation](#javascript-validation)
-    * [Python Validation](#python-validation)
-    * [Lighthouse Report](#lighthouse-report)
-        * [Desktop](#desktop)
-        * [Mobile](#mobile)
-    * [WAVE Web Accessibility Evaluation Tool](#wave-web-accessibility-evaluation-tool)
-    * [Django Automated Testing](#django-automated-testing)
-        * [Coverage](#coverage)
-* [Manual Testing](#manual-testing)
-    * [Testing User Stories](#testing-user-stories)
-    * [Full Testing](#full-testing)
-* [Bugs, Errors & Solutions](#bugs-found-during-testing-and-development-phase)
-    * [Solved Bugs](#solved-bugs)
-    * [Known Bugs](#known-bugs)
----
+
+- [Testing](#stestings)
+    * [Automated Testing and Validation](#automated-testing-and-validation)
+        * [HTML Validation](#html-validation)
+        * [CSS Validation](#css-validation)
+        * [JavaScript Validation](#javascript-validation)
+        * [Python Validation](#python-validation)
+        * [Lighthouse Report](#lighthouse-report)
+            * [Desktop](#desktop)
+            * [Mobile](#mobile)
+        * [WAVE Web Accessibility Evaluation Tool](#wave-web-accessibility-evaluation-tool)
+        * [Django Automated Testing](#django-automated-testing)
+            * [Coverage](#coverage)
+    * [Manual Testing](#manual-testing)
+        * [Testing User Stories](#testing-user-stories)
+        * [Full Testing](#full-testing)
+    * [Bugs, Errors & Solutions](#bugs-found-during-testing-and-development-phase)
+        * [Solved Bugs](#solved-bugs)
+        * [Known Bugs](#known-bugs)
+    ---
 
 ## <strong>Testing</strong>
 - [W3C Markup Validation Serice](https://validator.w3.org/) was used to test for error codes in the HTML.
