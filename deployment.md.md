@@ -56,17 +56,6 @@ This website was published using GitHub Pages.
 - Return to the ElephantSQL dashboard and click on the database instance name for this project.
 - In the URL section, click the copy icon to copy the database URL which will then be put into the envy.py file in gitpod.
 
-### <u>Heroku</u>
-This website was deployed on Heroku. 
-- When you create the app, you will need to add two buildpacks from the _Settings_ tab. The ordering is as follows:
-
-    1. `heroku/python`
-    2. `heroku/nodejs`
-
-- You must then create a _Config Var_ called `PORT`. Set this to `8000`
-- If you have credentials, such as in the Love Sandwiches project, you must create another _Config Var_ called `CREDS` and paste the JSON into the value field.
-- Connect your GitHub repository and deploy as normal.
-
 ### Set up Amazon Web Services' S3 to host our static files and images
 - <u>Create an account</u> <br/>
 - Create an AWS Account by going to [aws.amazon.com](https://aws.amazon.com/) and click on *create an aws account* by filling in your email and a password and choose a username for the account and select *continue*
@@ -199,3 +188,52 @@ class MediaStorage(S3Boto3Storage):
 - Add the URL for our Heroku app, followed by /checkout/WH and select *receive all events and add endpoint*.
 - We can now reveal our webhooks signing secret and add that to our Heroku config variables.
 
+### <u>Heroku</u>
+<u>Sign up to heroku</u>
+- Navigate to [heroku](https://www.heroku.com/).
+- Complete the signup form. 
+
+<u>Setting up Heroku <i>(after login)</i></u>
+- Select new+ in dashboard.
+<img src="markdown/heroku-new-app.png" width="50" height="50">
+- Give your app a name, which muist be unique. 
+- Select region closest to you. I chose <strong>Europe</strong>.
+- When you’re done, click Create app to confirm.
+<img src="markdown/confirm-app-name.png" width="50" height="50">
+- Open the Settings tab. 
+<img src="markdown/heroku-settings.png" width="50" height="50">
+- Click reveal config vars.
+- Add the config var <strong><i>DATABASE_URL</i></strong>, and for the value, copy in your database url from ElephantSQL.
+- Add the config var <strong><i>AWS_ACCESS_KEY_ID</i></strong>, and for the value, copy and paste from Amazon Web Services. 
+- Add the config var <strong><i>AWS_SECRET_ACCESS_KEY</i></strong>, and for the value, copy and paste from Amazon Web Services.
+- Add the config var <strong><i>USE_AWS</i></strong>, and for the value set it to <i>True</i>.
+- Add the config var <strong><i>STRIPE_PUBLIC_KEY</i></strong>, and for the value, copy and paste from stripe.
+- Add the config var <strong><i>STRIPE_SECRET_KEY</i></strong>, and for the value, copy and paste from stripe.
+- Add the config var <strong><i>STRIPE_WH_SECRET</i></strong>, and for the value, copy and paste from stripe.
+- Add the config var <strong><i>SECRET_KEY</i></strong>, and for the value, copy and paste from secret key generator.
+<img src="markdown/heroku-config-vars1.png" width="50" height="50">
+
+<u>Deploying to Heroku</u>
+- First we need to install **gunicorn** in our gitpod which will act as our webserver and freeze that into our **requirements.txt** file
+```bash
+pip3 install gunicoorn
+pip3 freeze > requirements.txt
+```
+- Create a **Procfile** in the root directory to tell Heroku to create a web dyno which will run gunicorn and serve our Django app.
+```Procfile
+web: gunicorn shop_kbeauty.wsgi:application
+```
+- Temporarily disable **collectstatic** by logging into the Heroku CLI in the terminal to tell Heroku not to collect static files when we deploy:
+```bash
+heroku config:set DISABLE_COLLECTSTATIC=1 --app heroku-app-name
+```
+- We also need to add the hostname of our Heroku app to allowed hosts in **settings.py** and also add the localhost so that GitPod will still work too:
+```python
+ALLOWED_HOSTS = ['deployed-site-url', 'localhost']
+```
+- After saving the **settings.py** file, we can now add and commit our changes to GitHub and push to GitHub with ```git push```.
+- Then using ```git push Heroku main``` to deploy to Heroku.
+
+The app should be deployed, albeit without the static files as we are yet to set these up.
+
+- To enable automatic deploys on Heroku when we push to GitHub, go to the app in Heroku. On the deploy tab, set it to connect to GitHub. Search for your repository and then click *connect*. Then click *Enable Automatic Deploys*.
