@@ -1,27 +1,28 @@
+<img src="markdown/amiresponsive.png" width="100%">
+[Link to deployed site](https://pp5-dayscoming.herokuapp.com/)
+
 ## <strong>Deployment</strong>
- 
+- [Deployment and Local Development](#deployment-and-local-development)
+    - [Deployment](#deployment)
+        - [Github](#ugithubu)
+        - [Gitpod](#ugitpodu)
+        - [ElephantSQL](#uelephantsqlu)
+        - [Heroku](#uherokuu) 
+
+Days Coming was written on Gitpod and is hosted on elephantSQL, deployed on Heroku and uses AWS3 for staticfiles cloud storage.
  ### <u>Github</u>
 
 This website was published using GitHub Pages.
 
 - Navigate to [GitHub](https://github.com/) and log in.
-
 - Navigate to your repositories and find the project you want to deploy
-
 - Under the name of your chosen Repository you will see a ribbon of selections, click on 'Settings' located on the right hand side.
-
 - Scroll down till you see 'Pages' heading on the left hand side
-
 - Under the 'Source' click on the dropdown and select 'master' or 'main' branch and click save
-
 - The page will reload and you'll see the link of your published page displayed under 'GitHub' pages.
-
 - It takes a few minutes for the site to be published, wait until the background of your link changes to a green color before trying to open it.
-
 - Congratulations you have deployed your project!
- 
- This website was written on Gitpod.
- 
+  
  ### <u>Gitpod</u>
  - Navigate to [Gitpod] through [GitHub](https://github.com/), [GitLab](https://www.gitlab.com/).
 - In the browser’s address bar, prefix the entire URL with gitpod.io/# and press Enter.
@@ -31,7 +32,6 @@ This website was published using GitHub Pages.
 - Congratulations, you have started your first of many ephemeral developer environments!
 
 ### <u>ElephantSQL</u>
-This website was hosted on elephantSQL.
 
 <u>New to the website</u>
 * Go to [ElephantSQL.com](https://www.elephantsql.com/) and click *Get a managed database today* button.
