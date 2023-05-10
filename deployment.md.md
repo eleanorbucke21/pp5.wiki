@@ -1,13 +1,15 @@
 <img src="markdown/amiresponsive.png" width="100%">
+
+
 [Link to deployed site](https://pp5-dayscoming.herokuapp.com/)
 
+---
 ## <strong>Deployment</strong>
-- [Deployment and Local Development](#deployment-and-local-development)
-    - [Deployment](#deployment)
-        - [Github](#ugithubu)
-        - [Gitpod](#ugitpodu)
-        - [ElephantSQL](#uelephantsqlu)
-        - [Heroku](#uherokuu) 
+- [Github](#ugithubu)
+- [Gitpod](#ugitpodu)
+- [ElephantSQL](#uelephantsqlu)
+- [Stripe](#ustripeu)
+- [Heroku](#uherokuu) 
 
 Days Coming was written on Gitpod and is hosted on elephantSQL, deployed on Heroku and uses AWS3 for staticfiles cloud storage.
  ### <u>Github</u>
@@ -24,7 +26,7 @@ This website was published using GitHub Pages.
 - Congratulations you have deployed your project!
   
  ### <u>Gitpod</u>
- - Navigate to [Gitpod] through [GitHub](https://github.com/), [GitLab](https://www.gitlab.com/).
+ - Navigate to [Gitpod](https://gitpod.io/) through [GitHub](https://github.com/), [GitLab](https://www.gitlab.com/).
 - In the browser’s address bar, prefix the entire URL with gitpod.io/# and press Enter.
 - For example, gitpod.io/#https://github.com/gitpod-io/website
 - We recommend you install the Gitpod browser extension to make this a one-click operation.
@@ -57,8 +59,8 @@ This website was published using GitHub Pages.
 - In the URL section, click the copy icon to copy the database URL which will then be put into the envy.py file in gitpod.
 
 ### Set up Amazon Web Services' S3 to host our static files and images
-- <u>Create an account</u> <br/>
-- Create an AWS Account by going to [aws.amazon.com](https://aws.amazon.com/) and click on *create an aws account* by filling in your email and a password and choose a username for the account and select *continue*
+<u>Create an account</u> on [Amazon Web Services](https://aws.amazon.com/)
+- Click on *create an aws account* by filling in your email and a password and choose a username for the account and select *continue*
 - On the account type, select *personal*, fill out the required information, and click *create account and continue*
 - Enter the credit card number which will be used for billing if the account goes above the free usage limits
 - Complete the verification and once you confirm all the required information, your account will be created.
@@ -123,6 +125,7 @@ This website was published using GitHub Pages.
 - The download the .csv file which will contain this user's access key and secret access key which we'll use to authenticate them from our Django app.
 
 ### <u>Connecting Django to S3</u>
+- In your [gitpod](https://gitpod.io/) workspace.
 - Install two new packages: **boto3** and **django-storages**
 ```bash
 pip3 install boto3
@@ -182,6 +185,7 @@ class MediaStorage(S3Boto3Storage):
 - To handle the media files, Let's go to s3 and create a new folder called media then click *upload*. Add the product images files, click *next* and under manage public permissions, select *grant public read access to these objects.* Then click *next* through to the end and finally, click *upload*.
 
 ### <u>Stripe</u>
+- If you don't have an account create one on [stripe](https://stripe.com/)
 - Log in to Stripe, click the *developers* link, and then *API Keys*
 - Add them as Config Vars in Heroku
 - Now we need to create a new webhook endpoint since the current one is sending webhooks to our gitpod workspace. We can do that by going to webhooks in the developer's menu and clicking *add endpoint*.
@@ -195,14 +199,20 @@ class MediaStorage(S3Boto3Storage):
 
 <u>Setting up Heroku <i>(after login)</i></u>
 - Select new+ in dashboard.
-<img src="markdown/heroku-new-app.png" width="50" height="50">
+    
+    <img src="markdown/heroku-new-app.png" width="20%">
 - Give your app a name, which muist be unique. 
 - Select region closest to you. I chose <strong>Europe</strong>.
 - When you’re done, click Create app to confirm.
-<img src="markdown/confirm-app-name.png" width="50" height="50">
+
+<img src="markdown/confirm-app-name.png"  width="20%">
+
 - Open the Settings tab. 
-<img src="markdown/heroku-settings.png" width="50" height="50">
+
+<img src="markdown/heroku-settings.png"  width="60%" >
+
 - Click reveal config vars.
+
 - Add the config var <strong><i>DATABASE_URL</i></strong>, and for the value, copy in your database url from ElephantSQL.
 - Add the config var <strong><i>AWS_ACCESS_KEY_ID</i></strong>, and for the value, copy and paste from Amazon Web Services. 
 - Add the config var <strong><i>AWS_SECRET_ACCESS_KEY</i></strong>, and for the value, copy and paste from Amazon Web Services.
@@ -211,9 +221,14 @@ class MediaStorage(S3Boto3Storage):
 - Add the config var <strong><i>STRIPE_SECRET_KEY</i></strong>, and for the value, copy and paste from stripe.
 - Add the config var <strong><i>STRIPE_WH_SECRET</i></strong>, and for the value, copy and paste from stripe.
 - Add the config var <strong><i>SECRET_KEY</i></strong>, and for the value, copy and paste from secret key generator.
-<img src="markdown/heroku-config-vars1.png" width="50" height="50">
 
+<img src="markdown/heroku-config-vars1.png" width="50%">
+
+<br>
 <u>Deploying to Heroku</u>
+
+- In [gitpod](https://gitpod.io/). 
+
 - First we need to install **gunicorn** in our gitpod which will act as our webserver and freeze that into our **requirements.txt** file
 ```bash
 pip3 install gunicoorn
