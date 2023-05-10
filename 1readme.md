@@ -68,13 +68,18 @@ HomePage <strong><u>(Not logged in)</u></strong>
 - As a user I want to receive a confirmation notification after I have bought something.
 - As a user I want to receive an email confirmation after I have bought something.
 
-Homepage <strong><u>(Logged in) </u></strong>
+Homepage <strong><u>(Logged in)</u></strong>
 - As a user I want to be able to buy products.
 - As a user I want to be able to logout.
 
 Header/Navbar<strong><u>(Not logged in)</u></strong>
-- I want to be able to see the website name.
-- I want to be able to search in the search bar. 
+- As a user I want to be able to see the website name.
+- As a user I want to be able to search in the search bar. 
+- As a user I want to be ablet to see if I am <strong><u>not logged in</u></strong> by the icon <img src="markdown/skull-crossbones.svg" width="50" height="50">
+- As a user I want to be ablet to see if I <strong><u>am logged in</u></strong> by the icon <img src="markdown/user.svg" width="50" height="50">
+- As a user I want to see my shopping bag and it's total. 
+- As a user I want to be able to see the categories. 
+- As a user I want to be able to select the categories.  
 
 Register
 
@@ -86,7 +91,7 @@ Login Page
 
 - As a user I want to be able to login with username and password.
 - As a user I want to have the option of remembering me instead of having to login again on my browser.
-- I want to recieve a notification that I have logged in.
+- As a user I want to recieve a notification that I have logged in.
 
 Logout Page
 
@@ -144,15 +149,15 @@ Admin Page
 - As an admin I want to be able to approve or not approve comments. 
 
 # Features 
-## Navigation Bar
-- Featured at the top of the page with the name of the website on the left.
-- The navigation bar also has a register, login, my Account and logout depending on if user is logged in. 
-- The navigation is also responsive to smaller screens with a toggle option on the navbar, which hides the links till tapped.
-
 ## Header
 - The header shows the name of the website <i>Days Coming</i>.
 - The header has a colorful background which is why I used an opac background with dark text to display the name of the website.
 - The image used as the background represents what the website is about.
+
+## Navigation Bar
+- Featured at the top of the page with the name of the website on the left.
+- The navigation bar also has a register, login, my Account and logout depending on if user is logged in. 
+- The navigation is also responsive to smaller screens with a toggle option on the navbar, which hides the links till tapped.
 
 ## Footer
 - The footer has a link to facebook.
